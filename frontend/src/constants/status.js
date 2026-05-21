@@ -1,0 +1,32 @@
+export const statusTone = {
+  SUCCESS: 'bg-green-100 text-success',
+  FAILED: 'bg-red-100 text-danger',
+  ERROR: 'bg-red-100 text-danger',
+  CRITICAL: 'bg-red-100 text-danger',
+  WARNING: 'bg-orange-100 text-warning',
+  INFO: 'bg-blue-100 text-primary',
+  ONLINE: 'bg-green-100 text-success',
+  READY: 'bg-green-100 text-success',
+  SCANNING: 'bg-blue-100 text-primary',
+  OFFLINE: 'bg-slate-200 text-slate-600',
+  PENDING: 'bg-orange-100 text-warning',
+  SENT: 'bg-blue-100 text-primary',
+  TIMEOUT: 'bg-red-100 text-danger',
+  CLOSED: 'bg-slate-200 text-slate-700',
+  OPENING: 'bg-blue-100 text-primary',
+  OPENED: 'bg-green-100 text-success',
+  WAITING_PASSENGER: 'bg-orange-100 text-warning',
+  CLOSING: 'bg-blue-100 text-primary',
+  PASSED: 'bg-green-100 text-success',
+  WAITING: 'bg-orange-100 text-warning',
+  NO_PASSENGER: 'bg-slate-200 text-slate-600',
+};
+
+export const gateFlow = [
+  'CLOSED',
+  'OPENING',
+  'OPENED',
+  'WAITING_PASSENGER',
+  'CLOSING',
+  'ERROR',
+];
